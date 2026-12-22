@@ -52,5 +52,8 @@ secrets:
     - BADGE_SERVICE_TOKEN
     # keystore v2 的服务端密钥（docs/keystore.md）。丢了所有 v2 用户都解不开 keystore，务必另行备份
     - KEYSTORE_SERVER_SECRET
+    # Semi ↔ Rice S2S 只读桥。SECRET 与 Rice 侧 RICE_SEMI_BRIDGE_SECRET 相同
+    - RICE_BRIDGE_URL
+    - RICE_BRIDGE_SECRET
 
 retain_containers: 3

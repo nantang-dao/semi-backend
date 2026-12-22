@@ -72,6 +72,11 @@ Rails.application.routes.draw do
     post "reject"          => "badges#reject"
   end
 
+  # 乡建稻米（Grains）只读代理
+  scope "/rice" do
+    get "balance" => "rice#balance"
+  end
+
   # OIDC Discovery
   get ".well-known/openid-configuration" => "oauth#openid_configuration"
 
